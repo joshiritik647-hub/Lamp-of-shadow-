@@ -2,7 +2,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lamp of Shadows</title>
 <meta name="claude:search" content="A small atmospheric 2D puzzle platformer in Hinglish. You carry an oil lamp: gold blocks are solid only in its light, violet shadow blocks only in the dark. One hundred levels with keyboard and touch controls.">
 <link href="https://fonts.googleapis.com/css2?family=Tillana:wght@600&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
 <style>

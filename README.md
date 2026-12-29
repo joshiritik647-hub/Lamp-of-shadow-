@@ -1,5 +1,3 @@
-index.html
-<!doctype html>
 <html lang="hi-Latn">
 <head>
 <meta charset="utf-8">
